@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vidcuts Studio</title>
+<meta name="description" content="Vidcuts Studio: ferramenta particular que transforma vídeos autorizados em Shorts para o canal Vidcuts no YouTube.">
+<!-- Se o Google pedir para verificar o domínio, cole aqui a etiqueta meta do Google Search Console. -->
+<link rel="icon" href="icone.svg">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header>
+<a class="marca" href="./"><img src="icone.svg" alt="" width="30" height="30">Vidcuts <b>Studio</b></a>
+<nav aria-label="Páginas"><a href="./" aria-current="page">Início</a><a href="privacidade.html">Privacidade</a><a href="termos.html">Termos</a></nav>
+</header>
+<main>
+<h1>Shorts a partir de vídeos autorizados</h1>
+<p class="sub">O Vidcuts Studio é uma ferramenta particular, usada por uma única pessoa: o responsável pelo canal <a href="https://www.youtube.com/@vidcuts01">Vidcuts</a> no YouTube.</p>
+
+<div class="card">
+<p>Ele transforma vídeos longos de criadores que <b>autorizaram por escrito</b> o uso do seu conteúdo em Shorts verticais, com legendas, títulos e descrições, e os envia ao canal Vidcuts.</p>
+<p>O programa roda no computador do responsável. Não há site com login, cadastro de usuários nem servidores próprios: esta página existe para descrever o aplicativo e suas regras.</p>
+</div>
+
+<h2>Como funciona</h2>
+<ol>
+<li><b>Monitoramento:</b> consulta, pela API oficial do YouTube, as publicações públicas dos canais dos criadores autorizados, para saber quando há vídeo novo.</li>
+<li><b>Arquivos:</b> o vídeo completo é fornecido pelo responsável, a partir do material entregue pelos criadores. O Vidcuts Studio <b>não baixa vídeos do YouTube</b>.</li>
+<li><b>Transcrição:</b> a fala é transcrita no próprio computador, com o Whisper (software livre).</li>
+<li><b>Seleção e textos:</b> trechos da transcrição podem ser enviados à Groq, um serviço de inteligência artificial, para escolher os melhores momentos, escrever títulos e conferir a qualidade. Isso só acontece quando o criador autorizou esse processamento externo.</li>
+<li><b>Produção:</b> o corte vertical, as legendas e o controle de qualidade são feitos no computador.</li>
+<li><b>Publicação:</b> o Short sobe como <b>privado</b> no canal Vidcuts e, se a programação estiver ligada, é marcado para ficar público num horário definido.</li>
+</ol>
+
+<h2>Acesso ao YouTube</h2>
+<p>O Vidcuts Studio usa a <a href="https://developers.google.com/youtube/v3">API de Dados do YouTube</a> e pede uma única permissão, “Gerenciar sua conta do YouTube”, concedida pelo responsável na página do Google. Ela é usada para:</p>
+<ul>
+<li>conferir que a conta conectada é a do canal Vidcuts e mostrar seus números (inscritos, visualizações e vídeos);</li>
+<li>enviar os Shorts como vídeos privados e programar, alterar ou cancelar a publicação deles;</li>
+<li>alterar título, descrição e hashtags dos vídeos que o próprio aplicativo enviou;</li>
+<li>listar os vídeos e as estatísticas do canal Vidcuts e acompanhar o processamento.</li>
+</ul>
+<p>O aplicativo não apaga vídeos, não lê nem publica comentários, não vê mensagens e não acessa outros serviços do Google.</p>
+<p>Ao usar estes recursos, aplicam-se os <a href="https://www.youtube.com/t/terms">Termos de Serviço do YouTube</a> e a <a href="https://policies.google.com/privacy">Política de Privacidade do Google</a>. Os detalhes do tratamento dos dados estão na nossa <a href="privacidade.html">Política de Privacidade</a>.</p>
+
+<h2>Direitos dos criadores</h2>
+<p>Só são usados vídeos de criadores que autorizaram por escrito a edição, a publicação no canal Vidcuts e a monetização. Os Shorts creditam o criador original. Se você é titular de um conteúdo e quer falar sobre o uso dele, use o contato abaixo.</p>
+
+<h2>Contato</h2>
+<p>E-mail: <a href="mailto:hobsshaw0@gmail.com">hobsshaw0@gmail.com</a></p>
+</main>
+<footer>
+<p>Vidcuts Studio · <a href="privacidade.html">Política de Privacidade</a> · <a href="termos.html">Termos de Serviço</a></p>
+<p>O Vidcuts Studio não é afiliado ao YouTube, ao Google nem à Groq.</p>
+</footer>
+</body>
+</html>
